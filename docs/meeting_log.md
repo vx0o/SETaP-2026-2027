@@ -255,3 +255,25 @@ What we discussed: During the meeting we completed the non-functional requiremen
 Tasks Before the Next Meeting
 * Go over lecture slides for system architecture and modelling
 * Split user requirements into groups for members to break down into system architecture after the practical
+
+
+
+Meeting 9:
+Date: 17 November 2026 
+
+Attendees:
+- Veroniki Adamanantopoulou
+- Muhamed Abdualla
+- Niall Clark
+- Apinaiya Sinnathamby
+- Jaco Chan
+- Maria Borz
+
+Main Purpose of the Meeting: split concepts between group members to complete the system architectural model
+
+What we discussed/did: During the meeting, we went through the Architectural Design Practical slides to make sure everyone had a clear understanding of the task before starting. We then split our already made concepts for the project across the group, so every member had a few to work on, and we used our designated concepts to create the attributes, along with what they do, for the architectural diagram using Miro. Some examples of ones we added are Contribution Manager, Group Manager, and Task Manager. Once each member created the boxes on Miro from their concepts, the group discussed how all the attributes would relate to each other and drew arrows between them.
+
+Outcome of the Meeting: submitted a draft of our architectural design model
+
+Tasks Before the Next Meeting:
+- Refine/improve the architectural model and remove unnecessary attributes 

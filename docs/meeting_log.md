@@ -276,4 +276,38 @@ What we discussed/did: During the meeting, we went through the Architectural Des
 Outcome of the Meeting: submitted a draft of our architectural design model
 
 Tasks Before the Next Meeting:
-- Refine/improve the architectural model and remove unnecessary attributes 
+- Refine/improve the architectural model and remove unnecessary attributes
+
+
+
+Meeting 10:
+Date: 23/10/26
+
+Attendees: 
+- Veroniki Adamanantopoulou
+- Muhamed Abdualla
+- Niall Clark
+- Apinaiya Sinnathamby
+- Jaco Chan
+- Maria Borz
+
+
+Main Purpose of the Meeting: Reflect on Claudia's feedback and modify the system requirements and the architectural design. 
+
+What we discussed/did\: During the meeting, we modified our system requirements by breaking them down into the columns -  prerequisites, functional system requirements, valid and invalid scenarios, concepts affected and availability. Our non-functional requirements seemed to have some faults, so we also added, removed and modified some requirements. We then moved onto the architectural design, a new section was created for managers that didn't have a direct link but had an association with the other managers. Associated methods were also added inside of the manager entities. 
+
+Outcome of the meeting: Finish the draft of the system requirements and modify the architectural design for another review. 
+
+Tasks before the Next Meeting: 
+Have a look at how to approach the use case model and potentially make a start on it.  
+
+
+
+
+
+
+
+
+
+
+

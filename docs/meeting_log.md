@@ -294,12 +294,39 @@ Attendees:
 
 Main Purpose of the Meeting: Reflect on Claudia's feedback and modify the system requirements and the architectural design. 
 
-What we discussed/did\: During the meeting, we modified our system requirements by breaking them down into the columns -  prerequisites, functional system requirements, valid and invalid scenarios, concepts affected and availability. Our non-functional requirements seemed to have some faults, so we also added, removed and modified some requirements. We then moved onto the architectural design, a new section was created for managers that didn't have a direct link but had an association with the other managers. Associated methods were also added inside of the manager entities. 
+What we discussed/did\: During the meeting, we modified our system requirements by breaking them down into the columns -  prerequisites, functional system requirements, valid and invalid scenarios, concepts affected and availability. Our non-functional requirements seemed to have some faults, so we also added, removed and modified some requirements. We then moved onto the architectural design, a new section was created for managers that didn't have a direct link but had an association with the other managers. Associated methods were added inside of the manager entities and labels were added to the links.  
 
 Outcome of the meeting: Finish the draft of the system requirements and modify the architectural design for another review. 
 
 Tasks before the Next Meeting: 
 Have a look at how to approach the use case model and potentially make a start on it.  
+
+Meeting 11: 
+Date: 24/10/26 
+
+Attendees: 
+- Veroniki Adamanantopoulou
+- Muhamed Abdualla
+- Niall Clark
+- Apinaiya Sinnathamby
+- Jaco Chan
+- Maria Borz
+
+Main Purpose of the Meeting: Make a start on the use case model
+
+What we discussed/did: During the meeting, we split the project into 5 use cases and assigned each other one of those cases. We then viewed an example of a use case model to get a general idea of what features it should include. Afterwards, we then used the recommended template and modified it to our assigned use case. We then as a group reviewed each of the cases and discussed what needed to be altered.   
+
+Outcome of the Meeting: Create a draft of the use cases
+
+Tasks Before the Next Meeting:
+- Fix any issues with the use cases 
+
+
+
+
+
+
+
 
 
 

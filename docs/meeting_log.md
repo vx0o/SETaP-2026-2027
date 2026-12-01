@@ -281,7 +281,7 @@ Tasks Before the Next Meeting:
 
 
 Meeting 10:
-Date: 23/10/26
+Date: 23/11/26
 
 Attendees: 
 - Veroniki Adamanantopoulou
@@ -302,7 +302,7 @@ Tasks before the Next Meeting:
 Have a look at how to approach the use case model and potentially make a start on it.  
 
 Meeting 11: 
-Date: 24/10/26 
+Date: 24/11/26 
 
 Attendees: 
 - Veroniki Adamanantopoulou
